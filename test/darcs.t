@@ -58,7 +58,7 @@
          Use ddaarrccss hheellpp eennvviirroonnmmeenntt for help on environment variables.
   
   EEXXIITT SSTTAATTUUSS
-         iinniittiiaalliizzee exits with:
+         ddaarrccss iinniittiiaalliizzee exits with:
   
          0   on success.
   
